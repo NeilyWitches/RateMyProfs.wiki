@@ -1,1 +1,8 @@
-Welcome to the RateMyStudents wiki!
+Welcome to the Rate My Students wiki!
+
+## Rate My Students design docs
++ [MVP List](https://github.com/NeilyWitches/RateMyStudents/wiki/MVP-List)
++ [Schema](https://github.com/NeilyWitches/RateMyStudents/wiki/Schema)
++ Backend Routes
++ Sample State
++ Frontend Routes
