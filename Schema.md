@@ -55,6 +55,7 @@
 + index on `review_id`
 + make like_id and review_id combination unique (no professor can like the same review more than once.)
 + `type` is a boolean, true for like, false for dislike
+// a user cannot like or disklike their own reviews
 
 ### Schools
 
