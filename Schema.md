@@ -90,3 +90,15 @@
 
 // index on foreign keys
 
+| column name  | data type | details                                      |
+|--------------|-----------|----------------------------------------------|
+| `id`         | integer   | not null, primary key                        |
+| `name`       | string    | not null, indexed                            |
+| `avg_rating` | float     | not null, range: 0 - 5 inclusive             |
+| `avg_grade`  | string    | in: ["A+", "A", "A-", "B+", "B", "B-", etc.] |
+| `school_id`  | integer   | not null, foreign key, indexed               |
+
++ index on name
++ index on school_id
+
+// indices on frequently searched by and foreign keys
