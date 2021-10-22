@@ -7,7 +7,6 @@
 | `name`            | string    | not null, indexed              |   |   |
 | `password_digest` | string    | not null                       |   |   |
 | `session_token`   | string    | not null, indexed, unique      |   |   |
-| `school_id`       | integer   | not null, foreign_key, indexed |   |   |
 | `date_started`    | date      |                                |   |   |
 | `created_at`      | datetime  | not null                       |   |   |
 | `updated_at`      | datetime  | not null                       |   |   |
@@ -30,6 +29,7 @@
 | `grade`      | string    | not null, must come from an array of values |   |   |
 | `author_id`  | integer   | not null, foreign_key, indexed              |   |   |
 | `student_id` | integer   | not null, foreign_key, indexed              |   |   |
+| `school_id`  | integer   | not null, foreign_key, indexed              |   |   |
 | `created_at` | datetime  | not null                                    |   |   |
 | `updated_at` | datetime  | not null                                    |   |   |
 
