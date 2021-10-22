@@ -1,3 +1,5 @@
+```
+javascript
 {
     entities: {
         users: {
@@ -136,3 +138,4 @@
         postSubmit: ["350 character limit"]
     }
 }
+```
