@@ -18,9 +18,9 @@ Rate My Students is a clone of Rate My Professors with a twist. The original app
 
 ### 4. School Page (2 days)
 + Each school will have a list of professors with links to their profiles
-+ Each school will have a list of students sorted by rating (displaying a limited number)
-+ Stats on the school's students' ratings will be displayed
-+ A sample of a few reviews of students
++ Each school will have a list of students sorted by rating (displaying a limited number) and will display average student rating
++ Displays the overall quality rating of the school.
++ Shows a list ratings on the school given by professors. Only users who have worked at the school may give rating.
 
 ### 5. Splash / Search with filters (2 days)
 + Homepage of the site primarily used to search, log in / log out / sign up / view or edit your profile
@@ -44,3 +44,5 @@ Rate My Students is a clone of Rate My Professors with a twist. The original app
 + shows students with the same major who go to the same school
 ### Professor Verification
 + A user signing up as a professor must verify they are a real professor
++ Submitting a correction to a student's information
++ Submitting a correction to a school's page
