@@ -90,6 +90,8 @@
 
 // index on foreign keys
 
+### Students
+
 | column name  | data type | details                                      |
 |--------------|-----------|----------------------------------------------|
 | `id`         | integer   | not null, primary key                        |
