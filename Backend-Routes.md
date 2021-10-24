@@ -73,7 +73,7 @@ The deletion of a school is impossible.
 
 A professor's show page will list the schools at which they have taught or teach, and a student's show page (their list of reviews) will show the schools the student has atteneded.
 
-### **`school ratings`*
+### **`school ratings`**
 + `POST /api/schools/:id/school_ratings` - form to complete a school rating
 + `PATCH /api/schools/:id/school_ratings/:id` - form to edit school rating if current user is the original author
 + `DELETE /api/schools/:id/school_ratings/:id` - deletion of school rating if current user is the original author
