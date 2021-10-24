@@ -4,5 +4,5 @@ Welcome to the Rate My Students wiki!
 + [MVP List](https://github.com/NeilyWitches/RateMyStudents/wiki/MVP-List)
 + [Schema](https://github.com/NeilyWitches/RateMyStudents/wiki/Schema)
 + Backend Routes
-+ Sample State
++ [Sample State] (https://github.com/NeilyWitches/RateMyStudents/wiki/Sample-State)
 + Frontend Routes
