@@ -14,7 +14,6 @@
 + index on `email, unique: true`
 + index on `name`
 + index on `session_token, unique: true`
-+ index on `school_id`
 
 // Index on foreign keys and columns frquently searched by
 
