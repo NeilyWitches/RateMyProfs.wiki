@@ -43,7 +43,7 @@ A school's show page will list some students, but this will be handled on the fr
 For now editing a student is impossible, but as a potential bonus feature, might add the feature of submitting a correction to a student.
 
 ### **`student_reviews`**
-+ `POST` /api/students/:id/student_reviews/ ` - form to create a new student_review
++ `POST /api/students/:id/student_reviews/ ` - form to create a new student_review
 + `GET /api/students/:id/student_reviews` - list of reviews written about a particular student
 + `PATCH /api/students/:id/student_reviews/:id` - form to edit a student review, the current user must be the author of this review
 + `DELETE /api/students/:id/student_reviews/:id` - deletion of review if current user is author
