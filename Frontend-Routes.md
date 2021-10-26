@@ -35,13 +35,19 @@ The following routes will be defined in the App Component.
 > > > + `SearchBy`
 > > > + `SearchByName`
 > > > + `SearchBySchool`
+> > > + `UserIndex`
 > > + `LeftSchool`
-> > > + `Dept`
+> > > + `Search`
 > > > + `Sort`
 > > > + `SchoolIndex`
+> > + `LefStudent`
+> > > + `SearchBy`
+> > > + `SearchByName`
+> > > + `SearchBySchool`
+> > > + `StudentIndex`
 > > + `LeftRate`
 > > > + `RateA`
-> > > + `RateAProf`
+> > > + `RateAStudent`
 > > > + `RateASchool`
 + `/home`
 > + `HomeSearch`
