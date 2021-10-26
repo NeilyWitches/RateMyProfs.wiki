@@ -61,10 +61,10 @@ The following routes will be defined in the App Component.
 > + `Top Students`
 > + `SchoolStats`
 > + `SchoolRatingIndex`
-> + `/schools/:schoolId/professors`
-> > + `ProfIndex`
-> + `/schools/:schoolId/students`
-> > + `StudentIndex`
++ `/schools/:schoolId/professors`
+> + `ProfIndex`
++ `/schools/:schoolId/students`
+> + `StudentIndex`
 + `/search`
 > + `ProfIndex`
 > + `StudentIndex`
