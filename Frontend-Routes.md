@@ -38,7 +38,7 @@ The following routes will be defined in the App Component.
 > > + `LeftSchool`
 > > > + `Dept`
 > > > + `Sort`
-> > > + `Index`
+> > > + `SchoolIndex`
 > > + `LeftRate`
 > > > + `RateA`
 > > > + `RateAProf`
