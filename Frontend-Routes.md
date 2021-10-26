@@ -22,8 +22,6 @@ The following routes will be defined in the App Component.
 
 ***
 
-Note: The sign up / sign in form has a backend route rather than a frontend route.
-
 ## Either:
 + `/` (exact)
 > + Redirects to `/home`
