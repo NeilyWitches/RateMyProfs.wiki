@@ -131,11 +131,11 @@ javascript
     },
     session: {
         currentUserId: 11,
-        currentLikes: [11] // we only show the actual likers/liked posts of max one post, reply, or user at a time (and when we have the opportunity to make another request for that information which can populate this array)
     },
     errors: {
         login: ["OOPS! it seems something went wrong"],
-        postSubmit: ["350 character limit"]
+        studenReviewSubmit: ["350 character limit"]
+        schoolRatingSubmit: ["350 character limit"]
     }
 }
 ```
