@@ -5,4 +5,4 @@ Welcome to the Rate My Students wiki!
 + [Schema](https://github.com/NeilyWitches/RateMyStudents/wiki/Schema)
 + [Backend Routes](https://github.com/NeilyWitches/RateMyStudents/wiki/Backend-Routes)
 + [Sample State](https://github.com/NeilyWitches/RateMyStudents/wiki/Sample-State)
-+ Frontend Routes
++ [Frontend Routes](https://github.com/NeilyWitches/RateMyStudents/wiki/Frontend-Routes)
