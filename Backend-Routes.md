@@ -67,7 +67,7 @@ Notes:
 
 The form to create a school is accessible the same way the form is to create a new student: by searching for a school and cliking add school at the bottom.
 
-For now editing a student is impossible, but as a potential bonus feature, might add the feature of submitting a correction to a student.
+For now editing a school is impossible, but as a potential bonus feature, might add the feature of submitting a correction to a student.
 
 The deletion of a school is impossible.
 
