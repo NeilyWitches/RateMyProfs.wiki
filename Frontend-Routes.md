@@ -40,7 +40,7 @@ The following routes will be defined in the App Component.
 > > > + `Search`
 > > > + `Sort`
 > > > + `SchoolIndex`
-> > + `LefStudent`
+> > + `LeftStudent`
 > > > + `SearchBy`
 > > > + `SearchByName`
 > > > + `SearchBySchool`
