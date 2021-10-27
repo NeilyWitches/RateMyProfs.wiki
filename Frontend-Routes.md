@@ -103,7 +103,7 @@ The following routes will be defined in the App Component.
 > + `NewStudentForm`
 + `/schools/new`
 > + `NewSchoolForm`
-+ `/schoolsratings/new`
++ `/schoolratings/new`
 > + `NewSchoolRatingForm`
 + `/schoolratings/edit/:schoolRatingId`
 > + `EditSchoolRatingForm`
