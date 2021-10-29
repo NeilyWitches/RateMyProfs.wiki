@@ -1,6 +1,6 @@
-Welcome to the Rate My Students wiki!
+Welcome to the Rate My Prof wiki!
 
-## Rate My Students design docs
+## Rate My Prof design docs
 + [MVP List](https://github.com/NeilyWitches/RateMyStudents/wiki/MVP-List)
 + [Schema](https://github.com/NeilyWitches/RateMyStudents/wiki/Schema)
 + [Backend Routes](https://github.com/NeilyWitches/RateMyStudents/wiki/Backend-Routes)
