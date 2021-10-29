@@ -1,4 +1,4 @@
-Rate My Students is a clone of Rate My Professors with a twist. The original application is a site in which students may rate / review professors they took at college so that other students may view the reviews and decide whether they would like to take that professor or not. Rate My Students  will flip the roles of the reviewer and the reviewee, but not the general audience. Students are still the primary viewer of the site, but instead view the site to be more critical of themselves, understand good study habits, and see what professors think of them.
+Rate My Prof is a clone of Rate My Professors with (slightly better design choices). The original application is a site in which students may rate / review professors they took at college so that other students may view the reviews and decide whether they would like to take that professor or not.
 
 ### 1. Hosting on Heroku (0.5 days)
 ### 2. User Authentication (2 days)
