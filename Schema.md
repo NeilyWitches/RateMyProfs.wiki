@@ -1,118 +1,151 @@
-### Users
+### `users`
 
-| column name       | data type | details                        |   |   |
-|-------------------|-----------|--------------------------------|---|---|
-| `id`              | integer   | not null, primary key          |   |   |
-| `email`           | string    | not null, indexed, unique      |   |   |
-| `first name`      | string    | not null, indexed              |   |   |
-| `last name`       | string    | not null, indexed              |   |   |
-| `password_digest` | string    | not null                       |   |   |
-| `session_token`   | string    | not null, indexed, unique      |   |   |
-| `grad_yr`         | string    | not null, indexed, unique      |   |   |
-| `school_id   `    | date      | foreign key, indexed           |   |   |
-| `created_at`      | datetime  | not null                       |   |   |
-| `updated_at`      | datetime  | not null                       |   |   |
+| **column name**   | **data type** | **details**                    |   |   |
+|-------------------|---------------|--------------------------------|---|---|
+| `id`              | integer       | not null, primary key          |   |   |
+| `email`           | string        | not null, indexed, unique      |   |   |
+| `first_name`      | string        | not null, indexed              |   |   |
+| `last_name`       | string        | not null, indexed              |   |   |
+| `password_digest` | string        | not null                       |   |   |
+| `session_token`   | string        | not null, indexed, unique      |   |   |
+| `grad_yr`         | integer       | range from 1990 - 3 + curr_yr  |   |   |
+| `school_id`       | date          | foreign key, indexed           |   |   |
+| `prof_id`         | date          | foreign key, indexed           |   |   |
+| `created_at`      | datetime      | not null                       |   |   |
+| `updated_at`      | datetime      | not null                       |   |   |
 
-+ index on `email, unique: true`
-+ index on `name`
-+ index on `session_token, unique: true`
++ index on `email, session_token, unique: true`
++ index on `first_name`, `last_name`, `school_id`, `prof_id`, `prof_save_id`
++ `school_id` points to `schools` table
++ `prof_id` points to `profs` table
 
 // Index on foreign keys and columns frquently searched by
 
-### Student Reviews
+### `prof_reviews`
 
-| column name  | data type | details                                     |   |   |
-|--------------|-----------|---------------------------------------------|---|---|
-| `id`         | integer   | not null, primary key                       |   |   |
-| `body`       | text      | not null, limit: 500                        |   |   |
-| `quality`    | float     | not null, range from 0.0 - 5.0, inclusive   |   |   |
-| `class`      | string    | not null                                    |   |   |
-| `grade`      | string    | not null, must come from an array of values |   |   |
-| `author_id`  | integer   | not null, foreign_key, indexed              |   |   |
-| `student_id` | integer   | not null, foreign_key, indexed              |   |   |
-| `school_id`  | integer   | not null, foreign_key, indexed              |   |   |
-| `created_at` | datetime  | not null                                    |   |   |
-| `updated_at` | datetime  | not null                                    |   |   |
+| **column name** | **data type** | **details**                                     |   |   |
+|-----------------|---------------|-------------------------------------------------|---|---|
+| `id`            | integer       | not null, primary key                           |   |   |
+| `body`          | text          | not null, limit: 350                            |   |   |
+| `quality`       | float         | not null, range from 0.0 - 5.0, inclusive       |   |   |
+| `difficulty`    | float         | not null, range from 0.0 - 5.0, inclusive       |   |   |
+| `class`         | string        | not null                                        |   |   |
+| `grade`         | string        | must come from an array of values               |   |   |
+| `tags`          | string        | must come from an array of values, limit: 3     |   |   |
+| `take_again`    | boolen        | not null                                        |   |   |
+| `for_credit`    | boolen        | not null                                        |   |   |
+| `txt_book`      | boolen        | not null                                        |   |   |
+| `attendance`    | boolen        |                                                 |   |   |
+| `author_id`     | integer       | not null, foreign_key, indexed                  |   |   |
+| `school_id`     | integer       | not null, foreign_key, indexed                  |   |   |
+| `created_at`    | datetime      | not null                                        |   |   |
+| `updated_at`    | datetime      | not null                                        |   |   |
 
 + index on `author_id`
 + index on `student_id`
 + limit number of characters on `body`
 + limit value on `quality`, must be a number from 0.0 to 5.0 inclusive
 + grade must be a value from an array of strings
++ take_again, for_credit, and txt_book is a boolean, true for yes and false for no
++ attendance is a boolean, true for mandatory false for not mandatory
++ may choose 0 - 3 tags
++ `author_id` points to `users` table
++ `school_id` poitns to `schools` table
 
 // The quality will be a float from 0.0 to 5.0 with precision no less or more than 0.1, might use drop down on the form
 // The grade must be a value from an array of strings, will use drop down on the form ["A+", "A", "A-", "B+", "Rather not say", "pending", etc.]
 
-### Likes
+### `likes`
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| `id`        | integer   | not null, primary key          |
-| `type`      | boolean   | not null                       |
-| `liker_id`  | integer   | not null, foreign key, indexed |
-| `review_id` | integer   | not null, foreign key, indexed |
+| **column name** | **data type** | **details**                        |
+|-----------------|---------------|------------------------------------|
+| `id`            | integer       | not null, primary key              |
+| `type`          | boolean       | not null                           |
+| `liker_id`      | integer       | not null, foreign key, indexed     |
+| `review_id`     | integer       | not null, foreign key, indexed     |
+| `created_at`    | datetime      | not null                           |
+| `updated_at`    | datetime      | not null                           |
 
 + index on `liker_id`
 + index on `review_id`
 + make like_id and review_id combination unique (no professor can like the same review more than once.)
 + `type` is a boolean, true for like, false for dislike
++ `liker_id` points to `users` table
++ `review_id` points to `prof_reviews` table
+
 // a user cannot like or disklike their own reviews
 
-### Schools
+### `schools`
 
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `name`       | string    | not null, indexed     |
-| `city_state` | string    | not null              |
-| `website`    | string    | not null              |
+| **column name**  | **data type** | **details**               |
+|------------------|---------------|---------------------------|
+| `id`             | integer       | not null, primary key     |
+| `name`           | string        | not null, indexed         |
+| `city_state`     | string        | not null                  |
+| `website`        | string        | not null                  |
+| `created_at`     | datetime      | not null                  |
+| `updated_at`     | datetime      | not null                  |
 
 + index on `name`
 
 // index on frequently searched by
 
-### School Ratings
+### `school_ratings`
 
-| column name  | data type | details                          |
-|--------------|-----------|----------------------------------|
-| `id`         | integer   | not null, primary key            |
-| `internet`   | integer   | not null, range: 0 - 5 inclusive |
-| `facilities` | integer   | not null, range: 0 - 5 inclusive |
-| `pay`        | integer   | not null, range: 0 - 5 inclusive |
-| `mgmt`       | integer   | not null, range: 0 - 5 inclusive |
-| `location`   | integer   | not null, range: 0 - 5 inclusive |
-| `food`       | integer   | not null, range: 0 - 5 inclusive |
-| `safety`     | integer   | not null, range: 0 - 5 inclusive |
-| `comment`    | text      | limit: 350                       |
-| `rater_id`   | integer   | not null, foreign key, indexed   |
-| `school_id`  | integer   | not null, foreign key, indexed   |
+| **column name**      | **data type** | **details**                 |
+|------------------|-----------|-------------------------------------|
+| `id`             | integer   | not null, primary key               |
+| `internet`       | integer   | not null, range: 0 - 5 inclusive    |
+| `facilities`     | integer   | not null, range: 0 - 5 inclusive    |
+| `reputation`     | integer   | not null, range: 0 - 5 inclusive    |
+| `opportunitites` | integer   | not null, range: 0 - 5 inclusive    |
+| `location`       | integer   | not null, range: 0 - 5 inclusive    |
+| `food`           | integer   | not null, range: 0 - 5 inclusive    |
+| `clubs`          | integer   | not null, range: 0 - 5 inclusive    |
+| `social`         | integer   | not null, range: 0 - 5 inclusive    |
+| `happiness`      | integer   | not null, range: 0 - 5 inclusive    |
+| `grad_yr`        | integer   | not null, range: 1990 - 3 + curr_yr |
+| `comment`        | text      | not null, limit: 350                |
+| `rater_id`       | integer   | not null, foreign key, indexed      |
+| `school_id`      | integer   | not null, foreign key, indexed      |
+| `created_at`     | datetime  | not null                            |
+| `updated_at`     | datetime  | not null                            |
 
 + index on `rater_id`
 + index on `school_id`
++ `rater_id` points to `users` table
++ `school_id` points to `schools` table
 
 // index on foreign keys
 
-### Students
+### `profs`
 
-| column name  | data type | details                                      |
-|--------------|-----------|----------------------------------------------|
-| `id`         | integer   | not null, primary key                        |
-| `name`       | string    | not null, indexed                            |
-| `avg_rating` | float     | not null, range: 0 - 5 inclusive             |
-| `avg_grade`  | string    | in: ["A+", "A", "A-", "B+", "B", "B-", etc.] |
-| `school_id`  | integer   | not null, foreign key, indexed               |
+| **column name**  | **data type** | **details**                                  |
+|------------------|---------------|----------------------------------------------|
+| `id`             | integer       | not null, primary key                        |
+| `first_name`     | string        | not null, indexed                            |
+| `last_name`      | string        | not null, indexed                            |
+| `subject`        | float         | not null, range: 0 - 5 inclusive             |
+| `school_id`      | integer       | not null, foreign key, indexed               |
+| `created_at`     | datetime      | not null                                     |
+| `updated_at`     | datetime      | not null                                     |
 
-+ index on name
-+ index on school_id
++ index on `first_name`
++ index on `last_name`
++ index on `school_id`
++ `school_id` points to `schools` table
 
-## Prof Saves
+## `prof_saves`
 
-| column name     | data type | details                                      |
-|-----------------|-----------|----------------------------------------------|
-| `id`            | integer   | not null, primary key                        |
-| `saver_id`      | string    | not null, indexed, foreign_key               |
-| `prof_saved_id` | float     | not null, indexed, foreign_key               |
-| `created_at`    | datetime  | not null                                     |
-| `updated_at`    | datetime  | not null                                     |
+| **column name** | **data type** | **details**                                  |
+|-----------------|---------------|----------------------------------------------|
+| `id`            | integer       | not null, primary key                        |
+| `saver_id`      | string        | not null, indexed, foreign_key               |
+| `prof_saved_id` | float         | not null, indexed, foreign_key               |
+| `created_at`    | datetime      | not null                                     |
+| `updated_at`    | datetime      | not null                                     |
+
++ `saver_id` points to `users` table
++ `prof_saved_id` points to `profs` table
 
 // indices on frequently searched by and foreign keys
