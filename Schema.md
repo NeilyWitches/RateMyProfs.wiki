@@ -4,10 +4,12 @@
 |-------------------|-----------|--------------------------------|---|---|
 | `id`              | integer   | not null, primary key          |   |   |
 | `email`           | string    | not null, indexed, unique      |   |   |
-| `name`            | string    | not null, indexed              |   |   |
+| `first name`      | string    | not null, indexed              |   |   |
+| `last name`       | string    | not null, indexed              |   |   |
 | `password_digest` | string    | not null                       |   |   |
 | `session_token`   | string    | not null, indexed, unique      |   |   |
-| `date_started`    | date      |                                |   |   |
+| `grad_yr`         | string    | not null, indexed, unique      |   |   |
+| `school_id   `    | date      | foreign key, indexed           |   |   |
 | `created_at`      | datetime  | not null                       |   |   |
 | `updated_at`      | datetime  | not null                       |   |   |
 
