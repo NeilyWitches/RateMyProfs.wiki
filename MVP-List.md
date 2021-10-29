@@ -12,7 +12,7 @@ Rate My Prof is a clone of Rate My Professors with (slightly better design choic
 + Can long as a student or a professor.
 
 ### 3. CRUD Prof Reviews (2 days)
-+ Any user can anonymously create, update, or destroy reviews of students.
++ Any user can anonymously create, update, edit, or destroy reviews of students.
 + Any and all users can read every student review and every school page. They can also create student reviews and school ratings. Users were signed in upon creating their own review / rating, also have the option to edit and delete that review as long as they are signed in.
 + Prof reviews can be liked 
 + The show page for each prof
