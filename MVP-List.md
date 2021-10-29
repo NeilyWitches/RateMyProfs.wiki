@@ -10,6 +10,7 @@ Rate My Prof is a clone of Rate My Professors with (slightly better design choic
 + Users cannot use certain features without logging in.
 + Users can access all other features of the site without the need to log in.
 + Can long as a student or a professor.
++ Prof has but one additional feature over a student login: Ability to edit prof info if they are signed in as that prof 
 
 ### 3. CRUD Prof Reviews (2 days)
 + Any user can anonymously create, update, edit, or destroy reviews of students.
