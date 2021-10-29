@@ -44,5 +44,3 @@ Rate My Students is a clone of Rate My Professors with a twist. The original app
 + shows students with the same major who go to the same school
 ### Professor Verification
 + A user signing up as a professor must verify they are a real professor
-+ Submitting a correction to a student's information
-+ Submitting a correction to a school's page
