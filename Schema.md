@@ -105,4 +105,14 @@
 + index on name
 + index on school_id
 
+## Prof Saves
+
+| column name     | data type | details                                      |
+|-----------------|-----------|----------------------------------------------|
+| `id`            | integer   | not null, primary key                        |
+| `saver_id`      | string    | not null, indexed, foreign_key               |
+| `prof_saved_id` | float     | not null, indexed, foreign_key               |
+| `created_at`    | datetime  | not null                                     |
+| `updated_at`    | datetime  | not null                                     |
+
 // indices on frequently searched by and foreign keys
