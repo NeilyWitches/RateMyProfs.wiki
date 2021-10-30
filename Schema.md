@@ -6,8 +6,8 @@
 | `email`           | string        | not null, indexed, unique      |   |   |
 | `first_name`      | string        | not null, indexed              |   |   |
 | `last_name`       | string        | not null, indexed              |   |   |
-| `password_digest` | string        | not null                       |   |   |
-| `session_token`   | string        | not null, indexed, unique      |   |   |
+| `password_digest` | string        |                                |   |   |
+| `session_token`   | string        | not null, indexed              |   |   |
 | `grad_yr`         | integer       | range from 1990 - 3 + curr_yr  |   |   |
 | `school_id`       | date          | foreign key, indexed           |   |   |
 | `prof_id`         | date          | foreign key, indexed           |   |   |
