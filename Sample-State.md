@@ -58,8 +58,8 @@ javascript
             2: {
                 id: 2,
                 type: true,
-                liker_id: 1,
-                review_id: 31,
+                likerId: 1,
+                reviewId: 31,
                 createdAt: "2021-05-01T07:28:26.524Z"
             },
         },
@@ -67,7 +67,7 @@ javascript
             1: {
                 id: 1,
                 name: "Bergen Community College",
-                city_state: "Paramus, New Jersey",
+                cityState: "Paramus, New Jersey",
                 website: "https://bergen.edu/"
             },
             2: {
@@ -77,7 +77,7 @@ javascript
                 website: "https://www.njcu.edu/"
             },
         },
-        school_ratings: {
+        schoolRatings: {
             5: {
                 id: 1,
                 internet: 5,
