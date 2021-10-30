@@ -35,50 +35,40 @@ The following routes will be defined in the App Component.
 > > > + `SearchBy`
 > > > + `SearchByName`
 > > > + `SearchBySchool`
-> > > + `UserIndex`
+> > > + `ProfIndex`
 > > + `LeftSchool`
 > > > + `Search`
 > > > + `Sort`
 > > > + `SchoolIndex`
-> > + `LeftStudent`
-> > > + `SearchBy`
-> > > + `SearchByName`
-> > > + `SearchBySchool`
-> > > + `StudentIndex`
 > > + `LeftRate`
 > > > + `RateA`
-> > > + `RateAStudent`
+> > > + `RateAProfessor`
 > > > + `RateASchool`
 + `/home`
 > + `HomeSearch`
 > + `HomeInfo`
-+ `/professors/:userId`
-> + `UserInfo`
-> + `SchoolIndex`
-> + `AuthoredReviews`
 + `/schools/:schoolId`
 > + `SchoolSummary`
-> + `Top Students`
+> + `Top Profs`
 > + `SchoolStats`
 > + `SchoolRatingIndex`
-+ `/schools/:schoolId/professors`
++ `/schools/:schoolId/profs`
 > + `ProfIndex`
 + `/schools/:schoolId/students`
 > + `StudentIndex`
 + `/search`
 > + `ProfIndex`
-> + `StudentIndex`
 > + `SchoolIndex`
-+ `/studentreviews/:studentId`
-> + `StudentSummary`
-> + `SchoolIndex`
-> + `SimilarStudents` (Bonus)
-> + `StudentReviewIndex`
++ `/profReviews/:profId`
+> + `ProfSummary`
+> + `SimilarProfs` (Bonus)
+> + `ProfReviewIndex`
++ `/profReviews/:profId/new`
+> + `NewProfReviewForm`
 ## Logged In:
 + `/home`
 > + `Header`
 > > + `ProfileButton` (includes logout)
-> + `MyRatingsButton`
 + `/account`
 > + `AccountHeader`
 + `/account/profile`
@@ -87,28 +77,28 @@ The following routes will be defined in the App Component.
 > + `EditSettings`
 > + `DeleteUser`
 + `/account/ratings`
-> + `StudentReviewsIndex`
+> + `ProfReviewsIndex`
 > + `SchoolRatingsIndex`
-> + `EditStudentReview`
+> + `EditProfReview`
 > + `EditSchoolRating`
++ `/account/savedProfs`
+> + `ProfIndex`
 + `/search`
-> + `AddStudent`
+> + `AddProf`
 > + `AddSchool`
-+ `/studentreviews/new`
-> + `NewStudentReviewForm`
-+ `/studentreviews/edit/:studentReviewId`
-> + `EditStudentReviewForm`
-> + `DeleteStudentReview`
-+ `/students/new`
-> + `NewStudentForm`
++ `/profReviews/edit/:profReviewId`
+> + `EditProfReviewForm`
+> + `DeleteProfReview`
++ `/prof/new`
+> + `NewProfForm`
 + `/schools/new`
 > + `NewSchoolForm`
-+ `/schoolratings/new`
++ `/schoolRatings/new`
 > + `NewSchoolRatingForm`
-+ `/schoolratings/edit/:schoolRatingId`
++ `/schoolratings/:schoolRatingId/edit`
 > + `EditSchoolRatingForm`
 > + `DeleteSchoolRating`
 ## Modals:
 + deleteUserConfirmation
-+ deleteStudentReviewConfirmation
++ deleteProfReviewConfirmation
 + deleteSchoolRatingConfirmation
