@@ -4,7 +4,7 @@
 ## API Endpoints
 ### **`users`** 
 + `POST /api/users` - sign up a new user, returns current user information (the new user)
-+ `GET /api/users/:id` - User's show page. Show's the professor's name, the shool(s) at which they work, and a list of the reviews they wrote.
++ `GET /api/users/:id` - Route containing user's show page info. The current user may only see their own show page. Contains user info, a list of the ratings they have authored, and a list of the profs they have saved. 
 + `GET /api/schools/:id/users` - List of professors who teach at a particular school.
 + `PATCH /api/users/:id` - edit a user (only when id is current user)
 + `DELETE /api/users/:id` - delete a user (deletion is permanent. authored reviews are not deleted when user is deleted. after deletion of account, users are unable to edit / delete authored reviews.)
@@ -12,9 +12,7 @@
 
 Notes: 
 
-Seeing a list of the professors who liked / disliked a review of a student will be done on the front end.
-
-A particular school's show page will show a list of users: the professors with accounts on the site that teach at that school.
+A particular school's show page will show a list the professors that teach at that school.
 
 Query string passed to index route for search will also include max number of results we want to return. A query will be made to populate the search landing page.
 
@@ -22,56 +20,57 @@ Query string passed to index route for search will also include max number of re
 + `POST /api/session` - log in - returns current user information
 + `DELETE api/session` - log out
 
-### **`students`**
-+ `POST /api/students`- form to create a new student
-+ `GET /api/students/:id/student_reviews` - list of reviews written about the student
-+ `GET /api/schools/:id/students` - list of students who go to a particular school
-+ `GET /api/students/search` - custom route, used with a query string, returns students matching a search with search filters applied
-
-Notes: 
-
-To create a new student, a logged in user may click add a student to the end of a student search.
-
-A student's show page is an index listing of all of the reviews written about the student.
-
-The deletion of a student is impossible.
-
-A bonus feature is purely on the front end which will show a list of similar students on the student's show page.
-
-A school's show page will list some students, but this will be handled on the front end. The user may click see all students and be redirected on the back end to a list of students who attend that school. 
-
-For now editing a student is impossible, but as a potential bonus feature, might add the feature of submitting a correction to a student.
-
-### **`student_reviews`**
-+ `POST /api/students/:id/student_reviews/ ` - form to create a new student_review
-+ `GET /api/students/:id/student_reviews` - list of reviews written about a particular student
-+ `PATCH /api/students/:id/student_reviews/:id` - form to edit a student review, the current user must be the author of this review
-+ `DELETE /api/students/:id/student_reviews/:id` - deletion of review if current user is author
+### **`prof_saves`**
++ `POST /api/prof_saves`- create a new prof_save
++ `GET /api/prof_saves/:user_id` - list of prof saves belonging to a user
++ `DELETE /api/prof_saves/:id/` - delete a prof save. current user can only delete their own prof_save.
 
 Notes:
 
-Student reviews are all completely nested under students.
+### **`profs`**
++ `POST /api/profs/` - create a new prof
++ `GET /api/:school_id/profs` - list of profs that work at a particular school
++ `GET /api/:user_id/profs` - list of saved profs the user has saved
++ `GET /api/profs/:id` - the information contained in a prof's show page.
++ `PATCH /api/profs/:id` - update a prof.
 
-A professor's show page will include a list of all the student reviews they have authored.
+To create a new prof, a user may click add a prof to the end of a student search.
 
-A paraticular school's show page will show a few reviews of students who go to that school.
+A prof's show page is an index listing of all of the reviews written about the  prof.
+
+The deletion of a prof is impossible.
+
+A bonus feature will show a list of similar profs on the prof's show page.
+
+A school's show page will list some profs. The user may click see all students and fetch from the back end a list of profs who attend that school.
+
+Users trying to edit a prof must be logged in as that prof.
+
+### **`prof_reviews`**
++ `POST /api/profs/:prof_id/prof_reviews/ ` - create a new prof_review
++ `GET /api/prof/:prof_id/prof_reviews` - list of reviews written about a particular student
++ `PATCH /api/profs/:prof_id/prof_reviews/:id` - update a prof review, the current user must be the author of this review
++ `DELETE /api/profs/:prof_id/prof_reviews/:id` - deletion of review if current user is author
+
+Notes:
+
+Prof reviews are all completely nested under profs.
+
+A user's show page will include a list of all the prof reviews they have authored.
 
 ### **`schools`**
-+ `POST /api/schools/` - form to create a school.
-+ `GET /api/schools/:id` - a particular school's show page. shows list of school ratings.
-+ `GET /api/schools/:id/students` - list of students who go to a particular school
-+ `GET /api/schools/:id/users` - List of professors who teach at a particular school.
++ `POST /api/schools/` - create a school.
++ `GET /api/schools/:id` - the information contained in a particular school's show page.
++ `GET /api/schools/:id/profs` - list of profs who work at a particular school
 + `GET /api/schools/search` - custom route, used with a query string, returns schools matching a search
 
 Notes:
 
-The form to create a school is accessible the same way the form is to create a new student: by searching for a school and cliking add school at the bottom.
+The form to create a school is accessible the same way the form is to create a new prof: by searching for a school and cliking add school at the bottom.
 
-For now editing a school is impossible, but as a potential bonus feature, might add the feature of submitting a correction to a student.
+Editing a school is impossible.
 
 The deletion of a school is impossible.
-
-A professor's show page will list the schools at which they have taught or teach, and a student's show page (their list of reviews) will show the schools the student has atteneded.
 
 ### **`school ratings`**
 + `POST /api/schools/:id/school_ratings` - form to complete a school rating
