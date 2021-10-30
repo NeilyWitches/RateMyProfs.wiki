@@ -17,7 +17,7 @@
 + index on `email, session_token, unique: true`
 + index on `first_name`, `last_name`, `school_id`, `prof_id`, `prof_save_id`
 + `school_id` points to `schools` table
-+ `prof_id` points to `profs` table
++ `prof_id` points to `profs` table, only users signed in as profs will have prof_id
 
 // Index on foreign keys and columns frquently searched by
 
