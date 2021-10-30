@@ -84,7 +84,7 @@ The following routes will be defined in the App Component.
 + `/search`
 > + `AddProf`
 > + `AddSchool`
-+ `/profReviews/edit/:profReviewId`
++ `/profReviews/:profReviewId/edit`
 > + `EditProfReviewForm`
 > + `DeleteProfReview`
 + `/prof/new`
