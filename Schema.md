@@ -46,7 +46,7 @@
 + index on `author_id`
 + index on `student_id`
 + limit number of characters on `body`
-+ limit value on `quality`, must be a number from 0.0 to 5.0 inclusive
++ limit value on `quality`, must be a number from 1 to 5 inclusive
 + grade must be a value from an array of strings
 + take_again, for_credit, and txt_book is a boolean, true for yes and false for no
 + attendance is a boolean, true for mandatory false for not mandatory
