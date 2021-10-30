@@ -52,48 +52,49 @@ The following routes will be defined in the App Component.
 > + `Top Profs`
 > + `SchoolStats`
 > + `SchoolRatingIndex`
++ `/schools/new`
+> + `NewSchoolForm`
++ `/schools/:schoolId/newSchoolRating`
+> + `NewSchoolRatingForm`
 + `/schools/:schoolId/profs`
 > + `ProfIndex`
 + `/search`
+> + `AddProf`
+> + `AddSchool`
++ `/search/profs/:profSearchQuery`
 > + `ProfIndex`
++ `/search/schools/:schoolSearchQuery`
 > + `SchoolIndex`
-+ `/profReviews/:profId`
++ `/profs/:profId`
 > + `ProfSummary`
 > + `SimilarProfs` (Bonus)
 > + `ProfReviewIndex`
-+ `/profReviews/:profId/new`
++ `/profs/new`
+> + `NewProfForm`
++ `/profs/:profId/newProfReview`
 > + `NewProfReviewForm`
 ## Logged In:
 + `/home`
 > + `Header`
 > > + `ProfileButton` (includes logout)
-+ `/account`
++ `/:userId`
 > + `AccountHeader`
-+ `/account/profile`
++ `/:userId/profile`
 > + `EditProfile`
-+ `/account/settings`
++ `/:userId/settings`
 > + `EditSettings`
 > + `DeleteUser`
-+ `/account/ratings`
++ `/:userId/ratings`
 > + `ProfReviewsIndex`
 > + `SchoolRatingsIndex`
 > + `EditProfReview`
 > + `EditSchoolRating`
-+ `/account/savedProfs`
++ `/:userId/savedProfs`
 > + `ProfIndex`
-+ `/search`
-> + `AddProf`
-> + `AddSchool`
-+ `/profReviews/:profReviewId/edit`
++ `/:userId/ratings/profReviews/:profReviewId/edit`
 > + `EditProfReviewForm`
 > + `DeleteProfReview`
-+ `/prof/new`
-> + `NewProfForm`
-+ `/schools/new`
-> + `NewSchoolForm`
-+ `/schoolRatings/new`
-> + `NewSchoolRatingForm`
-+ `/schoolratings/:schoolRatingId/edit`
++ `/:userId/ratings/profReviews/:profReviewId/edit
 > + `EditSchoolRatingForm`
 > + `DeleteSchoolRating`
 ## Modals:
