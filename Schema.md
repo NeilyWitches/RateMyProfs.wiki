@@ -31,7 +31,9 @@
 | `difficulty`    | float         | not null, range from 0.0 - 5.0, inclusive       |   |   |
 | `class`         | string        | not null                                        |   |   |
 | `grade`         | string        | must come from an array of values               |   |   |
-| `tags`          | string        | must come from an array of values, limit: 3     |   |   |
+| `tag1`          | string        | must come from an array of values               |   |   |
+| `tag2`          | string        | must come from an array of values               |   |   |
+| `tag3`          | string        | must come from an array of values               |   |   |
 | `take_again`    | boolen        | not null                                        |   |   |
 | `for_credit`    | boolen        | not null                                        |   |   |
 | `txt_book`      | boolen        | not null                                        |   |   |
@@ -51,6 +53,7 @@
 + may choose 0 - 3 tags
 + `author_id` points to `users` table
 + `school_id` poitns to `schools` table
++ tag1 != tag2 != tag3, tag1 != tag3
 
 // The quality will be a float from 0.0 to 5.0 with precision no less or more than 0.1, might use drop down on the form
 // The grade must be a value from an array of strings, will use drop down on the form ["A+", "A", "A-", "B+", "Rather not say", "pending", etc.]
