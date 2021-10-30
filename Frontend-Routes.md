@@ -94,7 +94,7 @@ The following routes will be defined in the App Component.
 + `/:userId/ratings/profReviews/:profReviewId/edit`
 > + `EditProfReviewForm`
 > + `DeleteProfReview`
-+ `/:userId/ratings/profReviews/:profReviewId/edit
++ `/:userId/ratings/profReviews/:profReviewId/edit`
 > + `EditSchoolRatingForm`
 > + `DeleteSchoolRating`
 ## Modals:
