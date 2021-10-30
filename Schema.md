@@ -17,7 +17,7 @@
 + index on `email, session_token, unique: true`
 + index on `first_name`, `last_name`, `school_id`, `prof_id`, `prof_save_id`
 + `school_id` points to `schools` table
-+ `prof_id` points to `profs` table, only users signed in as profs will have prof_id
++ `prof_id` points to `profs` table, only users signed in as profs will have prof_id, it cannot be null if they sign in as a prof, and it can only be one of an existing prof_id already in the database
 
 // Index on foreign keys and columns frquently searched by
 
@@ -38,8 +38,8 @@
 | `for_credit`    | boolen        | not null                                        |   |   |
 | `txt_book`      | boolen        | not null                                        |   |   |
 | `attendance`    | boolen        |                                                 |   |   |
-| `author_id`     | integer       | not null, foreign_key, indexed                  |   |   |
-| `school_id`     | integer       | not null, foreign_key, indexed                  |   |   |
+| `author_id`     | integer       |                                                 |   |   |
+| `prof_id`       | integer       | not null, foreign_key, indexed                  |   |   |
 | `created_at`    | datetime      | not null                                        |   |   |
 | `updated_at`    | datetime      | not null                                        |   |   |
 
@@ -51,6 +51,7 @@
 + take_again, for_credit, and txt_book is a boolean, true for yes and false for no
 + attendance is a boolean, true for mandatory false for not mandatory
 + may choose 0 - 3 tags
++ author_id is optional since prof_reviews are anonymous can be created by any user logged in or not
 + `author_id` points to `users` table
 + `school_id` poitns to `schools` table
 + `tag1 != tag2 != tag3 && tag1 != tag3`
