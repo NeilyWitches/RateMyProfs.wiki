@@ -54,8 +54,6 @@ The following routes will be defined in the App Component.
 > + `SchoolRatingIndex`
 + `/schools/:schoolId/profs`
 > + `ProfIndex`
-+ `/schools/:schoolId/students`
-> + `StudentIndex`
 + `/search`
 > + `ProfIndex`
 > + `SchoolIndex`
