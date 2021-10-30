@@ -54,7 +54,6 @@
 + author_id is optional since prof_reviews are anonymous can be created by any user logged in or not
 + `author_id` points to `users` table
 + `prof_id` points to `profs` table
-+ `tag1 != tag2 != tag3 && tag1 != tag3`
 
 // The quality will be a float from 0.0 to 5.0 with precision no less or more than 0.1, might use drop down on the form
 // The grade must be a value from an array of strings, will use drop down on the form ["A+", "A", "A-", "B+", "Rather not say", "pending", etc.]
