@@ -27,8 +27,8 @@
 |-----------------|---------------|-------------------------------------------------|---|---|
 | `id`            | integer       | not null, primary key                           |   |   |
 | `body`          | text          | not null, limit: 350                            |   |   |
-| `quality`       | float         | not null, range from 0.0 - 5.0, inclusive       |   |   |
-| `difficulty`    | float         | not null, range from 0.0 - 5.0, inclusive       |   |   |
+| `quality`       | integer       | not null, range from 1 - 5, inclusive           |   |   |
+| `difficulty`    | integer       | not null, range from 1 - 5, inclusive           |   |   |
 | `class`         | string        | not null                                        |   |   |
 | `grade`         | string        | must come from an array of values               |   |   |
 | `tag1`          | string        | must come from an array of values               |   |   |
