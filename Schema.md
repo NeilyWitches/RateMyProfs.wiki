@@ -128,7 +128,7 @@
 | `id`             | integer       | not null, primary key                        |
 | `first_name`     | string        | not null, indexed                            |
 | `last_name`      | string        | not null, indexed                            |
-| `subject`        | float         | not null, range: 0 - 5 inclusive             |
+| `subject`        | string        | not null                                     |
 | `school_id`      | integer       | not null, foreign key, indexed               |
 | `created_at`     | datetime      | not null                                     |
 | `updated_at`     | datetime      | not null                                     |
