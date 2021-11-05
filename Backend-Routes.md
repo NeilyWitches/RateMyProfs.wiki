@@ -5,7 +5,6 @@
 ### **`users`** 
 + `POST /api/users` - sign up a new user, returns current user information (the new user)
 + `GET /api/users/:id` - Route containing user's show page info. The current user may only see their own show page. Contains user info, a list of the ratings they have authored, and a list of the profs they have saved. 
-+ `GET /api/schools/:id/users` - List of professors who teach at a particular school.
 + `PATCH /api/users/:id` - edit a user (only when id is current user)
 + `DELETE /api/users/:id` - delete a user (deletion is permanent. authored reviews are not deleted when user is deleted. after deletion of account, users are unable to edit / delete authored reviews.)
 + `GET /api/users/search` - custom route, used with a query string, returns users matching a search
@@ -29,8 +28,6 @@ Notes:
 
 ### **`profs`**
 + `POST /api/profs/` - create a new prof
-+ `GET /api/:school_id/profs` - list of profs that work at a particular school
-+ `GET /api/:user_id/profs` - list of saved profs the user has saved
 + `GET /api/profs/:id` - the information contained in a prof's show page.
 + `PATCH /api/profs/:id` - update a prof.
 
@@ -47,10 +44,10 @@ A school's show page will list some profs. The user may click see all students a
 Users trying to edit a prof must be logged in as that prof.
 
 ### **`prof_reviews`**
-+ `POST /api/profs/:prof_id/prof_reviews/ ` - create a new prof_review
-+ `GET /api/prof/:prof_id/prof_reviews` - list of reviews written about a particular student
-+ `PATCH /api/profs/:prof_id/prof_reviews/:id` - update a prof review, the current user must be the author of this review
-+ `DELETE /api/profs/:prof_id/prof_reviews/:id` - deletion of review if current user is author
++ `POST /api/profs_reviews ` - create a new prof_review
++ `GET /api/prof_reviews` - list of reviews written about a particular prof
++ `PATCH /api/prof_reviews/:id` - update a prof review, the current user must be the author of this review
++ `DELETE /api/prof_reviews/:id` - deletion of review if current user is author
 
 Notes:
 
@@ -61,7 +58,7 @@ A user's show page will include a list of all the prof reviews they have authore
 ### **`schools`**
 + `POST /api/schools/` - create a school.
 + `GET /api/schools/:id` - the information contained in a particular school's show page.
-+ `GET /api/schools/:id/profs` - list of profs who work at a particular school
++ `GET /api/profs/:school_id` - list of profs who work at a particular school
 + `GET /api/schools/search` - custom route, used with a query string, returns schools matching a search
 
 Notes:
@@ -73,9 +70,9 @@ Editing a school is impossible.
 The deletion of a school is impossible.
 
 ### **`school ratings`**
-+ `POST /api/schools/:id/school_ratings` - form to complete a school rating
-+ `PATCH /api/schools/:id/school_ratings/:id` - form to edit school rating if current user is the original author
-+ `DELETE /api/schools/:id/school_ratings/:id` - deletion of school rating if current user is the original author
++ `POST /api/school_ratings` - form to complete a school rating
++ `PATCH /api/school_ratings/:id` - form to edit school rating if current user is the original author
++ `DELETE /api/school_ratings/:id` - deletion of school rating if current user is the original author
 
 Notes:
 
