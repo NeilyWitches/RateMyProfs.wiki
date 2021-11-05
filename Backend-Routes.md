@@ -39,13 +39,6 @@ A school's show page will list some profs. The user may click see all students a
 
 Users trying to edit a prof must be logged in as that prof.
 
-### **`prof_reviews`**
-+ `POST /api/profs_reviews ` - create a new prof_review
-+ `GET /api/prof_reviews` - list of reviews written about a particular prof
-+ `PATCH /api/prof_reviews/:id` - update a prof review, the current user must be the author of this review
-+ `DELETE /api/prof_reviews/:id` - deletion of review if current user is author
-+ `GET /api/prof_reviews/:id` - show json for a particular prof_review
-
 Notes:
 
 Prof reviews are all completely nested under profs.
