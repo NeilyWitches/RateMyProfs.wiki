@@ -1,4 +1,4 @@
-Welcome to the Rate My Prof wiki!
+Welcome to the [Rate My Prof](https://rate-my-profs.herokuapp.com/#/) wiki!
 
 ## Rate My Prof design docs
 + [MVP List](https://github.com/NeilyWitches/RateMyProf/wiki/MVP-List)
