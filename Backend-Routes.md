@@ -59,13 +59,6 @@ Editing a school is impossible.
 
 The deletion of a school is impossible.
 
-### **`school ratings`**
-+ `POST /api/school_ratings` - form to complete a school rating
-+ `PATCH /api/school_ratings/:id` - form to edit school rating if current user is the original author
-+ `DELETE /api/school_ratings/:id` - deletion of school rating if current user is the original author
-+ `GET /api/school_ratings/:id` - show json of a school
-+ `GET /api/school_ratings/:id`- list of all schools.
-
 Notes:
 
 A list of school ratings is found on a school's show page.
