@@ -19,16 +19,12 @@ Query string passed to index route for search will also include max number of re
 + `POST /api/session` - log in - returns current user information
 + `DELETE api/session` - log out
 
-### **`prof_saves`**
-+ `POST /api/prof_saves`- create a new prof_save
-+ `GET /api/prof_saves/:user_id` - list of prof saves belonging to a user
-+ `DELETE /api/prof_saves/:id/` - delete a prof save. current user can only delete their own prof_save.
-
 Notes:
 
 ### **`profs`**
 + `POST /api/profs/` - create a new prof
 + `GET /api/profs/:id` - the information contained in a prof's show page.
++ `GET /api/profs` - fetch all profs
 + `PATCH /api/profs/:id` - update a prof.
 
 To create a new prof, a user may click add a prof to the end of a student search.
@@ -48,6 +44,7 @@ Users trying to edit a prof must be logged in as that prof.
 + `GET /api/prof_reviews` - list of reviews written about a particular prof
 + `PATCH /api/prof_reviews/:id` - update a prof review, the current user must be the author of this review
 + `DELETE /api/prof_reviews/:id` - deletion of review if current user is author
++ `GET /api/prof_reviews/:id` - show json for a particular prof_review
 
 Notes:
 
@@ -58,7 +55,7 @@ A user's show page will include a list of all the prof reviews they have authore
 ### **`schools`**
 + `POST /api/schools/` - create a school.
 + `GET /api/schools/:id` - the information contained in a particular school's show page.
-+ `GET /api/profs/:school_id` - list of profs who work at a particular school
++ `GET /api/schoos/` - list of every school
 + `GET /api/schools/search` - custom route, used with a query string, returns schools matching a search
 
 Notes:
@@ -73,6 +70,8 @@ The deletion of a school is impossible.
 + `POST /api/school_ratings` - form to complete a school rating
 + `PATCH /api/school_ratings/:id` - form to edit school rating if current user is the original author
 + `DELETE /api/school_ratings/:id` - deletion of school rating if current user is the original author
++ `GET /api/school_ratings/:id` - show json of a school
++ `GET /api/school_ratings/:id`- list of all schools.
 
 Notes:
 
