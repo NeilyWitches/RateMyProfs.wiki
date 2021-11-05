@@ -5,7 +5,7 @@
 > > + `LeftBar`
 > > + [ Main Component ]
 > > + `Footer`
-* asdf
+- asdf
 
 ***
 The following routes will be defined in the App Component.
