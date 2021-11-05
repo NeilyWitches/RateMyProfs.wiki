@@ -54,7 +54,7 @@ The following routes will be defined in the App Component.
     + `SchoolRatingIndex`
 + `/schools/new`
     + `NewSchoolForm`
-+ `/schools/:schoolId/newSchoolRating`
++ `/schoolRatings/new`
     + `NewSchoolRatingForm`
 + `/schools/:schoolId/profs`
     + `ProfIndex`
@@ -71,30 +71,30 @@ The following routes will be defined in the App Component.
     + `ProfReviewIndex`
 + `/profs/new`
     + `NewProfForm`
-+ `/profs/:profId/newProfReview`
++ `/profReviews/new`
     + `NewProfReviewForm`
 ## Logged In:
 + `/home`
     + `Header`
         + `ProfileButton` (includes logout)
-+ `/:userId`
++ `/users/:userId`
     + `AccountHeader`
-+ `/:userId/profile`
++ `/users/:userId/profile`
     + `EditProfile`
-+ `/:userId/settings`
++ `/users/:userId/settings`
     + `EditSettings`
     + `DeleteUser`
-+ `/:userId/ratings`
++ `/users/:userId/ratings`
     + `ProfReviewsIndex`
     + `SchoolRatingsIndex`
     + `EditProfReview`
     + `EditSchoolRating`
-+ `/:userId/savedProfs`
++ `/users/:userId/savedProfs`
     + `ProfIndex`
-+ `/:userId/ratings/profReviews/:profReviewId/edit`
++ `/profReviews/:profReviewId/edit`
     + `EditProfReviewForm`
     + `DeleteProfReview`
-+ `/:userId/ratings/profReviews/:profReviewId/edit`
++ `/schoolRatings/:schoolRatingId/edit`
     + `EditSchoolRatingForm`
     + `DeleteSchoolRating`
 ## Modals:
