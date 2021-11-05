@@ -2,102 +2,101 @@
 + Root
     + App
         + `Header`
-> > + `LeftBar`
-> > + [ Main Component ]
-> > + `Footer`
-- asdf
+        + `LeftBar`
+        + [ Main Component ]
+        + `Footer`
 
 ***
 The following routes will be defined in the App Component.
 
 ## If not logged in:
 + `/home`
-> + `HomeSignUp`
+    + `HomeSignUp`
 + `/`
-> + `Header`
-> > + `LogInSignUp`
+    + `Header`
+    + `LogInSignUp`
 + `/signup`
-> + `SignUpForm`
+    + `SignUpForm`
 + `/login`
-> + `LogInForm`
+    + `LogInForm`
 
 ***
 
 ## Either:
 + `/` (exact)
-> + Redirects to `/home`
+    + Redirects to `/home`
 + `/`
-> + `Header`
-> > + `HomeButton`
-> > + `HeaderSearch`
-> > + `Socials`
-> + `LeftBar`
-> > + `LeftProfs`
-> > > + `SearchBy`
-> > > + `SearchByName`
-> > > + `SearchBySchool`
-> > > + `ProfIndex`
-> > + `LeftSchool`
-> > > + `Search`
-> > > + `Sort`
-> > > + `SchoolIndex`
-> > + `LeftRate`
-> > > + `RateA`
-> > > + `RateAProfessor`
-> > > + `RateASchool`
+    + `Header`
+        + `HomeButton`
+        + `HeaderSearch`
+        + `Socials`
+    + `LeftBar`
+        + `LeftProfs`
+            + `SearchBy`
+            + `SearchByName`
+            + `SearchBySchool`
+            + `ProfIndex`
+        + `LeftSchool`
+            + `Search`
+            + `Sort`
+            + `SchoolIndex`
+        + `LeftRate`
+            + `RateA`
+            + `RateAProfessor`
+            + `RateASchool`
 + `/home`
-> + `HomeSearch`
-> + `HomeInfo`
+    + `HomeSearch`
+    + `HomeInfo`
 + `/schools/:schoolId`
-> + `SchoolSummary`
-> + `Top Profs`
-> + `SchoolStats`
-> + `SchoolRatingIndex`
+    + `SchoolSummary`
+    + `Top Profs`
+    + `SchoolStats`
+    + `SchoolRatingIndex`
 + `/schools/new`
-> + `NewSchoolForm`
+    + `NewSchoolForm`
 + `/schools/:schoolId/newSchoolRating`
-> + `NewSchoolRatingForm`
+    + `NewSchoolRatingForm`
 + `/schools/:schoolId/profs`
-> + `ProfIndex`
+    + `ProfIndex`
 + `/search`
-> + `AddProf`
-> + `AddSchool`
+    + `AddProf`
+    + `AddSchool`
 + `/search/profs/:profSearchQuery`
-> + `ProfIndex`
+    + `ProfIndex`
 + `/search/schools/:schoolSearchQuery`
-> + `SchoolIndex`
+    + `SchoolIndex`
 + `/profs/:profId`
-> + `ProfSummary`
-> + `SimilarProfs` (Bonus)
-> + `ProfReviewIndex`
+    + `ProfSummary`
+    + `SimilarProfs` (Bonus)
+    + `ProfReviewIndex`
 + `/profs/new`
-> + `NewProfForm`
+    + `NewProfForm`
 + `/profs/:profId/newProfReview`
-> + `NewProfReviewForm`
+    + `NewProfReviewForm`
 ## Logged In:
 + `/home`
-> + `Header`
-> > + `ProfileButton` (includes logout)
+    + `Header`
+        + `ProfileButton` (includes logout)
 + `/:userId`
-> + `AccountHeader`
+    + `AccountHeader`
 + `/:userId/profile`
-> + `EditProfile`
+    + `EditProfile`
 + `/:userId/settings`
-> + `EditSettings`
-> + `DeleteUser`
+    + `EditSettings`
+    + `DeleteUser`
 + `/:userId/ratings`
-> + `ProfReviewsIndex`
-> + `SchoolRatingsIndex`
-> + `EditProfReview`
-> + `EditSchoolRating`
+    + `ProfReviewsIndex`
+    + `SchoolRatingsIndex`
+    + `EditProfReview`
+    + `EditSchoolRating`
 + `/:userId/savedProfs`
-> + `ProfIndex`
+    + `ProfIndex`
 + `/:userId/ratings/profReviews/:profReviewId/edit`
-> + `EditProfReviewForm`
-> + `DeleteProfReview`
+    + `EditProfReviewForm`
+    + `DeleteProfReview`
 + `/:userId/ratings/profReviews/:profReviewId/edit`
-> + `EditSchoolRatingForm`
-> + `DeleteSchoolRating`
+    + `EditSchoolRatingForm`
+    + `DeleteSchoolRating`
 ## Modals:
 + deleteUserConfirmation
 + deleteProfReviewConfirmation
