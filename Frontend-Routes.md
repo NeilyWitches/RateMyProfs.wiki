@@ -1,7 +1,7 @@
 ## Organization for Frontend Components:
 + Root
-> + App
-> > + `Header`
+    + App
+        + `Header`
 > > + `LeftBar`
 > > + [ Main Component ]
 > > + `Footer`
